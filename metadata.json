@@ -1,0 +1,6 @@
+{
+  "name": "TRB Flow",
+  "description": "Free 100% offline AI agent for Android with local GGUF LLMs (llama.cpp), offline Vosk voice control, 3D AI cursor, ZArchiver coder, 8x downloader, and universal APK scanner.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
